@@ -1,4 +1,4 @@
-package inter;
+package inter_1;
 
 import java.util.*;
 
